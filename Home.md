@@ -7,4 +7,14 @@ I've set up and tried [AndroBugs](https://github.com/AndroBugs/AndroBugs_Framewo
 ## Random Dinkin' Around
 I've set up SearchDiggity as a GUI frontend to the ShodanAPI.  There is a SHODAN version of SearchDiggity, this just unifies them all.
 
+##Get some APIs
+
+These are ones I got for Spiderfoot:
+ProjectHoneyPot.org
+SHODAN
+
+Others that I got:
+Google Custom Search API
+
+
 
