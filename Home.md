@@ -9,11 +9,23 @@ I've set up SearchDiggity as a GUI frontend to the ShodanAPI.  There is a SHODAN
 
 ##Get some APIs
 
-These are ones I got for Spiderfoot:
+**These are ones I got for Spiderfoot:**
+
 ProjectHoneyPot.org
+
 SHODAN
 
-Others that I got:
+BotScout.com
+
+MalwarePatrol.net
+
+VirusTotal
+
+IBM X-Force Exchange
+
+
+**Others that I got:**
+
 Google Custom Search API
 
 
